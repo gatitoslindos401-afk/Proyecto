@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Tipografía Planeación 2 (1D) */
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Colores de marca (1A) */
+  --color-primary-50: #F3EEF6;
+  --color-primary-100: #E5DCEB;
+  --color-primary-200: #B8B8FF;
+  --color-primary-500: #9381FF;
+  --color-primary-600: #6D3C52;
+  --color-primary-700: #4B2138;
+  --color-primary-800: #2D222F;
+
+  --color-secondary-100: #FADCD5;
+  --color-secondary-300: #FFD8BE;
+  --color-secondary-400: #DB7F8E;
+  --color-secondary-500: #9C7A97;
+  --color-secondary-600: #765D67;
+
+  /* Neutros y superficies (1B) */
+  --color-neutral-0: #F8F7FF;
+  --color-neutral-50: #FFEEDD;
+  --color-neutral-100: #E1FDFE;
+  --color-neutral-200: #D5C5C8;
+  --color-neutral-300: #B7B4AE;
+  --color-neutral-500: #888DA7;
+  --color-neutral-700: #604D53;
+  --color-neutral-900: #1B0C1A;
+  --color-text-muted: #726E68;
+  --color-text-inverse: #F8F7FF;
+
+  /* Colores de estado (1C) */
+  --color-success-text: #193A31;
+  --color-success-bg: #8BE8CB;
+  --color-success-border: #3EB9A8;
+
+  --color-error-text: #570210;
+  --color-error-bg: #FFDBDA;
+  --color-error-border: #DB7F8E;
+
+  --color-warning-text: #49273F;
+  --color-warning-bg: #FFD8BE;
+  --color-warning-border: #FADCD5;
+
+  --color-info-text: #211828;
+  --color-info-bg: #E1FDFE;
+  --color-info-border: #8097B7;
+
+  --color-neutral-badge-text: #303633;
+  --color-neutral-badge-bg: #D5C5C8;
+  --color-neutral-badge-border: #9DA3A4;
+
+  /* Tema de proyección 16:9 (1H) */
+  --color-proj-bg: #1B0C1A;
+  --color-proj-surface: #2D222F;
+  --color-proj-surface-alt: #4B2138;
+  --color-proj-border: #765D67;
+  --color-proj-text: #F8F7FF;
+  --color-proj-text-muted: #D5C5C8;
+  --color-proj-primary: #FADCD5;
+}
+
+/* Variables semánticas responsivas a Modo Claro y Modo Oscuro */
+:root {
+  --app-bg: #FFEEDD;
+  --app-surface: #F8F7FF;
+  --app-surface-alt: #F3EEF6;
+  --app-border: #D5C5C8;
+  --app-input-border: #B7B4AE;
+  --app-text: #1B0C1A;
+  --app-text-secondary: #604D53;
+  --app-text-muted: #726E68;
+}
+
+.dark {
+  --app-bg: #1B0C1A;
+  --app-surface: #2D222F;
+  --app-surface-alt: #3B283C;
+  --app-border: #765D67;
+  --app-input-border: #888DA7;
+  --app-text: #F8F7FF;
+  --app-text-secondary: #FADCD5;
+  --app-text-muted: #D5C5C8;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--app-bg);
+    color: var(--app-text);
+    line-height: 1.5;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    line-height: 1.2;
+  }
+
+  /* Anillo de foco índigo de 3 px (Planeación 2 - 1F) */
+  *:focus-visible {
+    outline: 3px solid #9381FF;
+    outline-offset: 2px;
+  }
+}
+
+/* Escalado tipográfico adaptable para Proyección Pública 16:9 (1H) */
+.projection-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 6rem); /* 40px - 96px */
+  line-height: 1.15;
+}
+
+.projection-word {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7.5vw, 9rem); /* 48px - 144px */
+  line-height: 1.1;
+}
+
+.projection-label {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.5vw, 2.5rem); /* 20px - 40px */
+  line-height: 1.2;
+}
