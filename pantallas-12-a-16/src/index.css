@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Modo oscuro por clase .dark en <html> (la pone ThemeContext) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens semánticos: claro por defecto, oscuro en .dark (paleta del PDF 1A-1C y 1H) */
+:root {
+  --app:#FFEEDD; --card:#F8F7FF; --alt:#E1FDFE; --line:#D5C5C8; --field:#B7B4AE;
+  --ink:#1B0C1A; --ink2:#604D53; --muted:#726E68;
+  --pri:#6D3C52; --pri-h:#4B2138; --pri-a:#2D222F; --on-pri:#F8F7FF;
+  --soft:#F3EEF6; --hi:#E5DCEB; --act:#B8B8FF; --focus:#9381FF;
+  --ok-t:#193A31; --ok-b:#8BE8CB; --ok-l:#3EB9A8;
+  --er-t:#570210; --er-b:#FFDBDA; --er-l:#DB7F8E;
+  --wa-t:#49273F; --wa-b:#FFD8BE; --wa-l:#FADCD5;
+  --in-t:#211828; --in-b:#E1FDFE; --in-l:#8097B7;
+  --ne-t:#303633; --ne-b:#D5C5C8; --ne-l:#9DA3A4;
+}
+.dark {
+  --app:#1B0C1A; --card:#2D222F; --alt:#4B2138; --line:#765D67; --field:#765D67;
+  --ink:#F8F7FF; --ink2:#D5C5C8; --muted:#B7B4AE;
+  --pri:#FADCD5; --pri-h:#FFD8BE; --pri-a:#DB7F8E; --on-pri:#1B0C1A;
+  --soft:#211828; --hi:#4B2138; --act:#9381FF; --focus:#B8B8FF;
+  --ok-t:#8BE8CB; --ok-b:#193A31; --er-t:#FFDBDA; --er-b:#570210;
+  --wa-t:#FFD8BE; --wa-b:#49273F; --wa-l:#765D67;
+  --in-t:#E1FDFE; --in-b:#211828; --ne-t:#D5C5C8; --ne-b:#303633;
+}
+
+@theme inline {
+  --color-app:var(--app); --color-card:var(--card); --color-alt:var(--alt); --color-line:var(--line); --color-field:var(--field);
+  --color-ink:var(--ink); --color-ink2:var(--ink2); --color-muted:var(--muted);
+  --color-pri:var(--pri); --color-pri-h:var(--pri-h); --color-pri-a:var(--pri-a); --color-on-pri:var(--on-pri);
+  --color-soft:var(--soft); --color-hi:var(--hi); --color-act:var(--act); --color-focus:var(--focus);
+  --color-ok-t:var(--ok-t); --color-ok-b:var(--ok-b); --color-ok-l:var(--ok-l);
+  --color-er-t:var(--er-t); --color-er-b:var(--er-b); --color-er-l:var(--er-l);
+  --color-wa-t:var(--wa-t); --color-wa-b:var(--wa-b); --color-wa-l:var(--wa-l);
+  --color-in-t:var(--in-t); --color-in-b:var(--in-b); --color-in-l:var(--in-l);
+  --color-ne-t:var(--ne-t); --color-ne-b:var(--ne-b); --color-ne-l:var(--ne-l);
+}
+
+/* Escala de marca fija (1A), tipografía (1D), radios y sombras (1F) */
+@theme {
+  --color-primary-50:#F3EEF6; --color-primary-100:#E5DCEB; --color-primary-200:#B8B8FF; --color-primary-500:#9381FF;
+  --color-primary-600:#6D3C52; --color-primary-700:#4B2138; --color-primary-800:#2D222F;
+  --color-secondary-100:#FADCD5; --color-secondary-300:#FFD8BE; --color-secondary-400:#DB7F8E; --color-secondary-500:#9C7A97; --color-secondary-600:#765D67;
+  --font-display:'Outfit', system-ui, sans-serif;
+  --font-sans:'Plus Jakarta Sans', system-ui, sans-serif;
+  --radius-sm:6px; --radius-md:12px; --radius-lg:16px; --radius-xl:24px;
+  --shadow-sm:0 1px 2px rgba(45,34,47,.12);
+  --shadow-md:0 4px 14px rgba(75,60,140,.14);
+  --shadow-lg:0 18px 44px rgba(75,60,140,.28);
+}
+
+@layer base {
+  body { @apply bg-app text-ink font-sans; line-height: 1.5; }
+  h1,h2,h3 { @apply font-display font-bold; line-height: 1.2; }
+  :focus-visible { outline: none; box-shadow: 0 0 0 3px var(--focus); }
+}

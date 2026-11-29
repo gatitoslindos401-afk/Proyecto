@@ -1,0 +1,407 @@
+[
+ {
+  "id": 1,
+  "w": "abeja",
+  "nivel": 1,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «abeja»."
+ },
+ {
+  "id": 2,
+  "w": "árbol",
+  "nivel": 1,
+  "oculta": true,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «árbol»."
+ },
+ {
+  "id": 3,
+  "w": "lápiz",
+  "nivel": 1,
+  "oculta": true,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «lápiz»."
+ },
+ {
+  "id": 4,
+  "w": "camión",
+  "nivel": 1,
+  "oculta": false,
+  "audio": false,
+  "completa": false,
+  "oracion": "Escribe una oración con «camión»."
+ },
+ {
+  "id": 5,
+  "w": "jirafa",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «jirafa»."
+ },
+ {
+  "id": 6,
+  "w": "ventana",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «ventana»."
+ },
+ {
+  "id": 7,
+  "w": "plátano",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «plátano»."
+ },
+ {
+  "id": 8,
+  "w": "mariposa",
+  "nivel": 1,
+  "oculta": true,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «mariposa»."
+ },
+ {
+  "id": 9,
+  "w": "zapato",
+  "nivel": 1,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «zapato»."
+ },
+ {
+  "id": 10,
+  "w": "tortuga",
+  "nivel": 1,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «tortuga»."
+ },
+ {
+  "id": 11,
+  "w": "cuaderno",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «cuaderno»."
+ },
+ {
+  "id": 12,
+  "w": "escuela",
+  "nivel": 1,
+  "oculta": true,
+  "audio": false,
+  "completa": false,
+  "oracion": "Escribe una oración con «escuela»."
+ },
+ {
+  "id": 13,
+  "w": "guitarra",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «guitarra»."
+ },
+ {
+  "id": 14,
+  "w": "naranja",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «naranja»."
+ },
+ {
+  "id": 15,
+  "w": "pájaro",
+  "nivel": 1,
+  "oculta": false,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «pájaro»."
+ },
+ {
+  "id": 16,
+  "w": "murciélago",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «murciélago»."
+ },
+ {
+  "id": 17,
+  "w": "cigüeña",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «cigüeña»."
+ },
+ {
+  "id": 18,
+  "w": "bicicleta",
+  "nivel": 2,
+  "oculta": true,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «bicicleta»."
+ },
+ {
+  "id": 19,
+  "w": "exhibir",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «exhibir»."
+ },
+ {
+  "id": 20,
+  "w": "ejército",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «ejército»."
+ },
+ {
+  "id": 21,
+  "w": "orquesta",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «orquesta»."
+ },
+ {
+  "id": 22,
+  "w": "biblioteca",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «biblioteca»."
+ },
+ {
+  "id": 23,
+  "w": "desahogo",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «desahogo»."
+ },
+ {
+  "id": 24,
+  "w": "reírse",
+  "nivel": 2,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «reírse»."
+ },
+ {
+  "id": 25,
+  "w": "hierba",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «hierba»."
+ },
+ {
+  "id": 26,
+  "w": "vaivén",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «vaivén»."
+ },
+ {
+  "id": 27,
+  "w": "ahínco",
+  "nivel": 2,
+  "oculta": true,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «ahínco»."
+ },
+ {
+  "id": 28,
+  "w": "envolver",
+  "nivel": 2,
+  "oculta": true,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «envolver»."
+ },
+ {
+  "id": 29,
+  "w": "jengibre",
+  "nivel": 2,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «jengibre»."
+ },
+ {
+  "id": 30,
+  "w": "vergüenza",
+  "nivel": 2,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «vergüenza»."
+ },
+ {
+  "id": 31,
+  "w": "ferrocarril",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «ferrocarril»."
+ },
+ {
+  "id": 32,
+  "w": "hipopótamo",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «hipopótamo»."
+ },
+ {
+  "id": 33,
+  "w": "exhaustivo",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «exhaustivo»."
+ },
+ {
+  "id": 34,
+  "w": "perspicaz",
+  "nivel": 3,
+  "oculta": false,
+  "audio": false,
+  "completa": false,
+  "oracion": "Escribe una oración con «perspicaz»."
+ },
+ {
+  "id": 35,
+  "w": "ambigüedad",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «ambigüedad»."
+ },
+ {
+  "id": 36,
+  "w": "vehemente",
+  "nivel": 3,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «vehemente»."
+ },
+ {
+  "id": 37,
+  "w": "efímero",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «efímero»."
+ },
+ {
+  "id": 38,
+  "w": "inefable",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «inefable»."
+ },
+ {
+  "id": 39,
+  "w": "ubicuo",
+  "nivel": 3,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «ubicuo»."
+ },
+ {
+  "id": 40,
+  "w": "acérrimo",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": true,
+  "oracion": "Escribe una oración con «acérrimo»."
+ },
+ {
+  "id": 41,
+  "w": "idiosincrasia",
+  "nivel": 3,
+  "oculta": false,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «idiosincrasia»."
+ },
+ {
+  "id": 42,
+  "w": "onomatopeya",
+  "nivel": 3,
+  "oculta": false,
+  "audio": false,
+  "completa": false,
+  "oracion": "Escribe una oración con «onomatopeya»."
+ },
+ {
+  "id": 43,
+  "w": "quirófano",
+  "nivel": 3,
+  "oculta": false,
+  "audio": false,
+  "completa": true,
+  "oracion": "Escribe una oración con «quirófano»."
+ },
+ {
+  "id": 44,
+  "w": "paralelepípedo",
+  "nivel": 3,
+  "oculta": true,
+  "audio": false,
+  "completa": false,
+  "oracion": "Escribe una oración con «paralelepípedo»."
+ },
+ {
+  "id": 45,
+  "w": "otorrinolaringólogo",
+  "nivel": 3,
+  "oculta": true,
+  "audio": true,
+  "completa": false,
+  "oracion": "Escribe una oración con «otorrinolaringólogo»."
+ }
+]

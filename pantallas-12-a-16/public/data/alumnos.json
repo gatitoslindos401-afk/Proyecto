@@ -1,0 +1,642 @@
+[
+ {
+  "id": 1,
+  "nombre": "Ana García López",
+  "carrera": "Pedagogía",
+  "semestre": 7,
+  "nivel": 1,
+  "avance": 81,
+  "racha": 8,
+  "dias": 11
+ },
+ {
+  "id": 2,
+  "nombre": "Luis Martínez Vásquez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 6,
+  "nivel": 2,
+  "avance": 15,
+  "racha": 3,
+  "dias": 15
+ },
+ {
+  "id": 3,
+  "nombre": "María Santiago Martínez",
+  "carrera": "Administración",
+  "semestre": 8,
+  "nivel": 2,
+  "avance": 39,
+  "racha": 2,
+  "dias": 4
+ },
+ {
+  "id": 4,
+  "nombre": "Carlos García Ortiz",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 6,
+  "nivel": 3,
+  "avance": 33,
+  "racha": 15,
+  "dias": 5
+ },
+ {
+  "id": 5,
+  "nombre": "Sofía Martínez Ramírez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 1,
+  "nivel": 1,
+  "avance": 67,
+  "racha": 11,
+  "dias": 4
+ },
+ {
+  "id": 6,
+  "nombre": "Diego Santiago García",
+  "carrera": "Diseño Gráfico",
+  "semestre": 1,
+  "nivel": 3,
+  "avance": 38,
+  "racha": 20,
+  "dias": 2
+ },
+ {
+  "id": 7,
+  "nombre": "Valeria García Cruz",
+  "carrera": "Derecho",
+  "semestre": 9,
+  "nivel": 2,
+  "avance": 21,
+  "racha": 11,
+  "dias": 7
+ },
+ {
+  "id": 8,
+  "nombre": "Jorge Martínez Hernández",
+  "carrera": "Diseño Gráfico",
+  "semestre": 9,
+  "nivel": 3,
+  "avance": 42,
+  "racha": 20,
+  "dias": 7
+ },
+ {
+  "id": 9,
+  "nombre": "Camila Santiago Santiago",
+  "carrera": "Diseño Gráfico",
+  "semestre": 4,
+  "nivel": 1,
+  "avance": 51,
+  "racha": 7,
+  "dias": 6
+ },
+ {
+  "id": 10,
+  "nombre": "Mateo García López",
+  "carrera": "Diseño Gráfico",
+  "semestre": 8,
+  "nivel": 2,
+  "avance": 93,
+  "racha": 0,
+  "dias": 0
+ },
+ {
+  "id": 11,
+  "nombre": "Daniela Martínez Vásquez",
+  "carrera": "Derecho",
+  "semestre": 8,
+  "nivel": 2,
+  "avance": 24,
+  "racha": 19,
+  "dias": 11
+ },
+ {
+  "id": 12,
+  "nombre": "Iván Santiago Martínez",
+  "carrera": "Administración",
+  "semestre": 6,
+  "nivel": 2,
+  "avance": 10,
+  "racha": 7,
+  "dias": 3
+ },
+ {
+  "id": 13,
+  "nombre": "Regina García Ortiz",
+  "carrera": "Pedagogía",
+  "semestre": 8,
+  "nivel": 1,
+  "avance": 43,
+  "racha": 6,
+  "dias": 15
+ },
+ {
+  "id": 14,
+  "nombre": "Pablo Martínez Ramírez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 1,
+  "nivel": 2,
+  "avance": 83,
+  "racha": 11,
+  "dias": 2
+ },
+ {
+  "id": 15,
+  "nombre": "Ana Santiago García",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 7,
+  "nivel": 3,
+  "avance": 96,
+  "racha": 6,
+  "dias": 15
+ },
+ {
+  "id": 16,
+  "nombre": "Luis García Cruz",
+  "carrera": "Pedagogía",
+  "semestre": 7,
+  "nivel": 3,
+  "avance": 42,
+  "racha": 2,
+  "dias": 12
+ },
+ {
+  "id": 17,
+  "nombre": "María Martínez Hernández",
+  "carrera": "Administración",
+  "semestre": 7,
+  "nivel": 3,
+  "avance": 10,
+  "racha": 5,
+  "dias": 5
+ },
+ {
+  "id": 18,
+  "nombre": "Carlos Santiago Santiago",
+  "carrera": "Pedagogía",
+  "semestre": 1,
+  "nivel": 1,
+  "avance": 75,
+  "racha": 14,
+  "dias": 4
+ },
+ {
+  "id": 19,
+  "nombre": "Sofía García López",
+  "carrera": "Diseño Gráfico",
+  "semestre": 8,
+  "nivel": 3,
+  "avance": 44,
+  "racha": 4,
+  "dias": 17
+ },
+ {
+  "id": 20,
+  "nombre": "Diego Martínez Vásquez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 3,
+  "nivel": 1,
+  "avance": 1,
+  "racha": 20,
+  "dias": 3
+ },
+ {
+  "id": 21,
+  "nombre": "Valeria Santiago Martínez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 3,
+  "nivel": 2,
+  "avance": 24,
+  "racha": 6,
+  "dias": 0
+ },
+ {
+  "id": 22,
+  "nombre": "Jorge García Ortiz",
+  "carrera": "Derecho",
+  "semestre": 4,
+  "nivel": 2,
+  "avance": 64,
+  "racha": 7,
+  "dias": 18
+ },
+ {
+  "id": 23,
+  "nombre": "Camila Martínez Ramírez",
+  "carrera": "Derecho",
+  "semestre": 5,
+  "nivel": 3,
+  "avance": 53,
+  "racha": 4,
+  "dias": 1
+ },
+ {
+  "id": 24,
+  "nombre": "Mateo Santiago García",
+  "carrera": "Derecho",
+  "semestre": 8,
+  "nivel": 3,
+  "avance": 74,
+  "racha": 16,
+  "dias": 13
+ },
+ {
+  "id": 25,
+  "nombre": "Daniela García Cruz",
+  "carrera": "Diseño Gráfico",
+  "semestre": 3,
+  "nivel": 3,
+  "avance": 19,
+  "racha": 16,
+  "dias": 16
+ },
+ {
+  "id": 26,
+  "nombre": "Iván Martínez Hernández",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 8,
+  "nivel": 1,
+  "avance": 77,
+  "racha": 0,
+  "dias": 4
+ },
+ {
+  "id": 27,
+  "nombre": "Regina Santiago Santiago",
+  "carrera": "Pedagogía",
+  "semestre": 3,
+  "nivel": 2,
+  "avance": 79,
+  "racha": 3,
+  "dias": 17
+ },
+ {
+  "id": 28,
+  "nombre": "Pablo García López",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 6,
+  "nivel": 3,
+  "avance": 66,
+  "racha": 16,
+  "dias": 17
+ },
+ {
+  "id": 29,
+  "nombre": "Ana Martínez Vásquez",
+  "carrera": "Administración",
+  "semestre": 2,
+  "nivel": 3,
+  "avance": 7,
+  "racha": 7,
+  "dias": 6
+ },
+ {
+  "id": 30,
+  "nombre": "Luis Santiago Martínez",
+  "carrera": "Derecho",
+  "semestre": 1,
+  "nivel": 1,
+  "avance": 64,
+  "racha": 14,
+  "dias": 17
+ },
+ {
+  "id": 31,
+  "nombre": "María García Ortiz",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 2,
+  "nivel": 2,
+  "avance": 41,
+  "racha": 19,
+  "dias": 16
+ },
+ {
+  "id": 32,
+  "nombre": "Carlos Martínez Ramírez",
+  "carrera": "Diseño Gráfico",
+  "semestre": 9,
+  "nivel": 1,
+  "avance": 88,
+  "racha": 8,
+  "dias": 14
+ },
+ {
+  "id": 33,
+  "nombre": "Sofía Santiago García",
+  "carrera": "Diseño Gráfico",
+  "semestre": 9,
+  "nivel": 2,
+  "avance": 64,
+  "racha": 7,
+  "dias": 16
+ },
+ {
+  "id": 34,
+  "nombre": "Diego García Cruz",
+  "carrera": "Derecho",
+  "semestre": 9,
+  "nivel": 1,
+  "avance": 57,
+  "racha": 4,
+  "dias": 13
+ },
+ {
+  "id": 35,
+  "nombre": "Valeria Martínez Hernández",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 7,
+  "nivel": 2,
+  "avance": 40,
+  "racha": 2,
+  "dias": 7
+ },
+ {
+  "id": 36,
+  "nombre": "Jorge Santiago Santiago",
+  "carrera": "Administración",
+  "semestre": 2,
+  "nivel": 1,
+  "avance": 85,
+  "racha": 9,
+  "dias": 3
+ },
+ {
+  "id": 37,
+  "nombre": "Camila García López",
+  "carrera": "Pedagogía",
+  "semestre": 6,
+  "nivel": 1,
+  "avance": 32,
+  "racha": 4,
+  "dias": 14
+ },
+ {
+  "id": 38,
+  "nombre": "Mateo Martínez Vásquez",
+  "carrera": "Pedagogía",
+  "semestre": 2,
+  "nivel": 2,
+  "avance": 62,
+  "racha": 5,
+  "dias": 7
+ },
+ {
+  "id": 39,
+  "nombre": "Daniela Santiago Martínez",
+  "carrera": "Pedagogía",
+  "semestre": 7,
+  "nivel": 3,
+  "avance": 51,
+  "racha": 10,
+  "dias": 13
+ },
+ {
+  "id": 40,
+  "nombre": "Iván García Ortiz",
+  "carrera": "Pedagogía",
+  "semestre": 6,
+  "nivel": 2,
+  "avance": 11,
+  "racha": 11,
+  "dias": 0
+ },
+ {
+  "id": 41,
+  "nombre": "Regina Martínez Ramírez",
+  "carrera": "Derecho",
+  "semestre": 9,
+  "nivel": 2,
+  "avance": 56,
+  "racha": 0,
+  "dias": 12
+ },
+ {
+  "id": 42,
+  "nombre": "Pablo Santiago García",
+  "carrera": "Derecho",
+  "semestre": 9,
+  "nivel": 3,
+  "avance": 37,
+  "racha": 16,
+  "dias": 2
+ },
+ {
+  "id": 43,
+  "nombre": "Ana García Cruz",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 4,
+  "nivel": 1,
+  "avance": 10,
+  "racha": 8,
+  "dias": 8
+ },
+ {
+  "id": 44,
+  "nombre": "Luis Martínez Hernández",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 3,
+  "nivel": 2,
+  "avance": 96,
+  "racha": 4,
+  "dias": 13
+ },
+ {
+  "id": 45,
+  "nombre": "María Santiago Santiago",
+  "carrera": "Derecho",
+  "semestre": 7,
+  "nivel": 1,
+  "avance": 68,
+  "racha": 16,
+  "dias": 18
+ },
+ {
+  "id": 46,
+  "nombre": "Carlos García López",
+  "carrera": "Administración",
+  "semestre": 6,
+  "nivel": 1,
+  "avance": 35,
+  "racha": 1,
+  "dias": 5
+ },
+ {
+  "id": 47,
+  "nombre": "Sofía Martínez Vásquez",
+  "carrera": "Administración",
+  "semestre": 2,
+  "nivel": 2,
+  "avance": 2,
+  "racha": 20,
+  "dias": 2
+ },
+ {
+  "id": 48,
+  "nombre": "Diego Santiago Martínez",
+  "carrera": "Derecho",
+  "semestre": 2,
+  "nivel": 3,
+  "avance": 28,
+  "racha": 2,
+  "dias": 8
+ },
+ {
+  "id": 49,
+  "nombre": "Valeria García Ortiz",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 8,
+  "nivel": 1,
+  "avance": 43,
+  "racha": 17,
+  "dias": 13
+ },
+ {
+  "id": 50,
+  "nombre": "Jorge Martínez Ramírez",
+  "carrera": "Derecho",
+  "semestre": 3,
+  "nivel": 1,
+  "avance": 67,
+  "racha": 7,
+  "dias": 3
+ },
+ {
+  "id": 51,
+  "nombre": "Camila Santiago García",
+  "carrera": "Pedagogía",
+  "semestre": 5,
+  "nivel": 1,
+  "avance": 23,
+  "racha": 6,
+  "dias": 9
+ },
+ {
+  "id": 52,
+  "nombre": "Mateo García Cruz",
+  "carrera": "Derecho",
+  "semestre": 9,
+  "nivel": 1,
+  "avance": 37,
+  "racha": 14,
+  "dias": 16
+ },
+ {
+  "id": 53,
+  "nombre": "Daniela Martínez Hernández",
+  "carrera": "Pedagogía",
+  "semestre": 5,
+  "nivel": 2,
+  "avance": 2,
+  "racha": 8,
+  "dias": 1
+ },
+ {
+  "id": 54,
+  "nombre": "Iván Santiago Santiago",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 1,
+  "nivel": 3,
+  "avance": 64,
+  "racha": 17,
+  "dias": 6
+ },
+ {
+  "id": 55,
+  "nombre": "Regina García López",
+  "carrera": "Diseño Gráfico",
+  "semestre": 8,
+  "nivel": 1,
+  "avance": 57,
+  "racha": 3,
+  "dias": 13
+ },
+ {
+  "id": 56,
+  "nombre": "Pablo Martínez Vásquez",
+  "carrera": "Administración",
+  "semestre": 9,
+  "nivel": 2,
+  "avance": 64,
+  "racha": 9,
+  "dias": 6
+ },
+ {
+  "id": 57,
+  "nombre": "Ana Santiago Martínez",
+  "carrera": "Pedagogía",
+  "semestre": 6,
+  "nivel": 1,
+  "avance": 90,
+  "racha": 20,
+  "dias": 4
+ },
+ {
+  "id": 58,
+  "nombre": "Luis García Ortiz",
+  "carrera": "Administración",
+  "semestre": 6,
+  "nivel": 1,
+  "avance": 16,
+  "racha": 0,
+  "dias": 2
+ },
+ {
+  "id": 59,
+  "nombre": "María Martínez Ramírez",
+  "carrera": "Derecho",
+  "semestre": 7,
+  "nivel": 1,
+  "avance": 7,
+  "racha": 2,
+  "dias": 12
+ },
+ {
+  "id": 60,
+  "nombre": "Carlos Santiago García",
+  "carrera": "Diseño Gráfico",
+  "semestre": 5,
+  "nivel": 3,
+  "avance": 31,
+  "racha": 9,
+  "dias": 1
+ },
+ {
+  "id": 61,
+  "nombre": "Sofía García Cruz",
+  "carrera": "Administración",
+  "semestre": 3,
+  "nivel": 1,
+  "avance": 34,
+  "racha": 14,
+  "dias": 0
+ },
+ {
+  "id": 62,
+  "nombre": "Diego Martínez Hernández",
+  "carrera": "Derecho",
+  "semestre": 6,
+  "nivel": 2,
+  "avance": 70,
+  "racha": 10,
+  "dias": 7
+ },
+ {
+  "id": 63,
+  "nombre": "Valeria Santiago Santiago",
+  "carrera": "Ingeniería en Sistemas",
+  "semestre": 5,
+  "nivel": 1,
+  "avance": 45,
+  "racha": 5,
+  "dias": 0
+ },
+ {
+  "id": 64,
+  "nombre": "Jorge García López",
+  "carrera": "Derecho",
+  "semestre": 7,
+  "nivel": 1,
+  "avance": 60,
+  "racha": 8,
+  "dias": 16
+ }
+]
