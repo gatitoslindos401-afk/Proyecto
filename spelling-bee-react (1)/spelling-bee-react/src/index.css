@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colores de marca del documento de planeación (modo claro) */
+:root {
+  --background: #ffeedd;
+  --foreground: #1b0c1a;
+  --card: #f8f7ff;
+  --card-foreground: #1b0c1a;
+  --muted: #e5dceb;
+  --muted-foreground: #726e68;
+  --border: #d5c5c8;
+  --input: #b7b4ae;
+  --primary: #6d3c52;
+  --primary-foreground: #f8f7ff;
+  --secondary: #9c7a97;
+  --secondary-foreground: #ffffff;
+  --accent: #fadcd5;
+  --accent-foreground: #49273f;
+  --brand: #6d3c52;
+  --ring: #9381ff;
+  --bar: #9381ff;
+  --sidebar: #2d222f;
+  --sidebar-foreground: #f8f7ff;
+  --header: #f8f7ff;
+  --success: #8be8cb;
+  --success-foreground: #193a31;
+  --success-border: #3eb9a8;
+  --warning: #ffd8be;
+  --warning-foreground: #49273f;
+  --warning-border: #fadcd5;
+  --danger: #ffdbda;
+  --danger-foreground: #570210;
+  --danger-border: #db7f8e;
+  --info: #e1fdfe;
+  --info-foreground: #211828;
+  --info-border: #8097b7;
+  --neutral: #d5c5c8;
+  --neutral-foreground: #303633;
+  --neutral-border: #9da3a4;
+}
+
+/* Modo oscuro */
+.dark {
+  --background: #1b0c1a;
+  --foreground: #f8f7ff;
+  --card: #2d222f;
+  --card-foreground: #f8f7ff;
+  --muted: #4b2138;
+  --muted-foreground: #d5c5c8;
+  --border: #604d53;
+  --input: #765d67;
+  --primary: #6d3c52;
+  --primary-foreground: #f8f7ff;
+  --secondary: #9c7a97;
+  --accent: #4b2138;
+  --accent-foreground: #ffd8be;
+  --brand: #db7f8e;
+  --sidebar: #120712;
+  --header: #2d222f;
+  --success: #193a31;
+  --success-foreground: #8be8cb;
+  --warning: #49273f;
+  --warning-foreground: #ffd8be;
+  --danger: #570210;
+  --danger-foreground: #ffdbda;
+  --info: #3a2a3c;
+  --info-foreground: #e1fdfe;
+  --neutral: #604d53;
+  --neutral-foreground: #d5c5c8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-brand: var(--brand);
+  --color-ring: var(--ring);
+  --color-bar: var(--bar);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-header: var(--header);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-border: var(--success-border);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-border: var(--warning-border);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-danger-border: var(--danger-border);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-border: var(--info-border);
+  --color-neutral: var(--neutral);
+  --color-neutral-foreground: var(--neutral-foreground);
+  --color-neutral-border: var(--neutral-border);
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Necesario para que los modales de Base UI queden por encima de todo */
+#root {
+  isolation: isolate;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "j1",
+    "nombre": "Dra. Laura Méndez",
+    "cargo": "Docente de Lengua y Literatura",
+    "semblanza": "Más de quince años enseñando ortografía y comprensión lectora. Ha coordinado concursos escolares de deletreo a nivel regional."
+  },
+  {
+    "id": "j2",
+    "nombre": "Mtro. Carlos Ríos",
+    "cargo": "Profesor de Inglés como segunda lengua",
+    "semblanza": "Especialista en pronunciación y fonética del inglés. Participa como juez en certámenes académicos desde hace diez años."
+  },
+  {
+    "id": "j3",
+    "nombre": "Lic. Sofía Hernández",
+    "cargo": "Editora y correctora de estilo",
+    "semblanza": "Trabaja en revisión de textos bilingües. Evalúa la redacción de las oraciones y el uso correcto de cada palabra."
+  }
+]

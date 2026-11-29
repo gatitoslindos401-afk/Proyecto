@@ -1,0 +1,317 @@
+[
+  {
+    "id": "p01",
+    "nivelId": "n1",
+    "texto": "apple",
+    "pista": "manzana",
+    "oculta": false
+  },
+  {
+    "id": "p02",
+    "nivelId": "n1",
+    "texto": "house",
+    "pista": "casa",
+    "oculta": false
+  },
+  {
+    "id": "p03",
+    "nivelId": "n1",
+    "texto": "water",
+    "pista": "agua",
+    "oculta": false
+  },
+  {
+    "id": "p04",
+    "nivelId": "n1",
+    "texto": "friend",
+    "pista": "amigo",
+    "oculta": false
+  },
+  {
+    "id": "p05",
+    "nivelId": "n1",
+    "texto": "school",
+    "pista": "escuela",
+    "oculta": false
+  },
+  {
+    "id": "p06",
+    "nivelId": "n1",
+    "texto": "orange",
+    "pista": "naranja",
+    "oculta": false
+  },
+  {
+    "id": "p07",
+    "nivelId": "n1",
+    "texto": "family",
+    "pista": "familia",
+    "oculta": false
+  },
+  {
+    "id": "p08",
+    "nivelId": "n1",
+    "texto": "window",
+    "pista": "ventana",
+    "oculta": false
+  },
+  {
+    "id": "p09",
+    "nivelId": "n1",
+    "texto": "garden",
+    "pista": "jardín",
+    "oculta": false
+  },
+  {
+    "id": "p10",
+    "nivelId": "n1",
+    "texto": "monkey",
+    "pista": "mono",
+    "oculta": false
+  },
+  {
+    "id": "p11",
+    "nivelId": "n1",
+    "texto": "yellow",
+    "pista": "amarillo",
+    "oculta": false
+  },
+  {
+    "id": "p12",
+    "nivelId": "n1",
+    "texto": "pencil",
+    "pista": "lápiz",
+    "oculta": false
+  },
+  {
+    "id": "p13",
+    "nivelId": "n1",
+    "texto": "summer",
+    "pista": "verano",
+    "oculta": false
+  },
+  {
+    "id": "p14",
+    "nivelId": "n1",
+    "texto": "bridge",
+    "pista": "puente",
+    "oculta": false
+  },
+  {
+    "id": "p15",
+    "nivelId": "n1",
+    "texto": "button",
+    "pista": "botón",
+    "oculta": true
+  },
+  {
+    "id": "p16",
+    "nivelId": "n2",
+    "texto": "calendar",
+    "pista": "calendario",
+    "oculta": false
+  },
+  {
+    "id": "p17",
+    "nivelId": "n2",
+    "texto": "library",
+    "pista": "biblioteca",
+    "oculta": false
+  },
+  {
+    "id": "p18",
+    "nivelId": "n2",
+    "texto": "february",
+    "pista": "febrero",
+    "oculta": false
+  },
+  {
+    "id": "p19",
+    "nivelId": "n2",
+    "texto": "neighbor",
+    "pista": "vecino",
+    "oculta": false
+  },
+  {
+    "id": "p20",
+    "nivelId": "n2",
+    "texto": "enough",
+    "pista": "suficiente",
+    "oculta": false
+  },
+  {
+    "id": "p21",
+    "nivelId": "n2",
+    "texto": "address",
+    "pista": "dirección",
+    "oculta": false
+  },
+  {
+    "id": "p22",
+    "nivelId": "n2",
+    "texto": "beautiful",
+    "pista": "hermoso",
+    "oculta": false
+  },
+  {
+    "id": "p23",
+    "nivelId": "n2",
+    "texto": "different",
+    "pista": "diferente",
+    "oculta": false
+  },
+  {
+    "id": "p24",
+    "nivelId": "n2",
+    "texto": "favorite",
+    "pista": "favorito",
+    "oculta": false
+  },
+  {
+    "id": "p25",
+    "nivelId": "n2",
+    "texto": "answer",
+    "pista": "respuesta",
+    "oculta": false
+  },
+  {
+    "id": "p26",
+    "nivelId": "n2",
+    "texto": "island",
+    "pista": "isla",
+    "oculta": false
+  },
+  {
+    "id": "p27",
+    "nivelId": "n2",
+    "texto": "whistle",
+    "pista": "silbato",
+    "oculta": true
+  },
+  {
+    "id": "p28",
+    "nivelId": "n2",
+    "texto": "knowledge",
+    "pista": "conocimiento",
+    "oculta": false
+  },
+  {
+    "id": "p29",
+    "nivelId": "n2",
+    "texto": "receive",
+    "pista": "recibir",
+    "oculta": false
+  },
+  {
+    "id": "p30",
+    "nivelId": "n2",
+    "texto": "tomorrow",
+    "pista": "mañana",
+    "oculta": false
+  },
+  {
+    "id": "p31",
+    "nivelId": "n3",
+    "texto": "accommodate",
+    "pista": "alojar o acomodar",
+    "oculta": false
+  },
+  {
+    "id": "p32",
+    "nivelId": "n3",
+    "texto": "necessary",
+    "pista": "necesario",
+    "oculta": false
+  },
+  {
+    "id": "p33",
+    "nivelId": "n3",
+    "texto": "separate",
+    "pista": "separar",
+    "oculta": false
+  },
+  {
+    "id": "p34",
+    "nivelId": "n3",
+    "texto": "rhythm",
+    "pista": "ritmo",
+    "oculta": false
+  },
+  {
+    "id": "p35",
+    "nivelId": "n3",
+    "texto": "definitely",
+    "pista": "definitivamente",
+    "oculta": false
+  },
+  {
+    "id": "p36",
+    "nivelId": "n3",
+    "texto": "occurrence",
+    "pista": "ocurrencia",
+    "oculta": false
+  },
+  {
+    "id": "p37",
+    "nivelId": "n3",
+    "texto": "conscience",
+    "pista": "conciencia",
+    "oculta": false
+  },
+  {
+    "id": "p38",
+    "nivelId": "n3",
+    "texto": "embarrass",
+    "pista": "avergonzar",
+    "oculta": false
+  },
+  {
+    "id": "p39",
+    "nivelId": "n3",
+    "texto": "millennium",
+    "pista": "milenio",
+    "oculta": false
+  },
+  {
+    "id": "p40",
+    "nivelId": "n3",
+    "texto": "parallel",
+    "pista": "paralelo",
+    "oculta": false
+  },
+  {
+    "id": "p41",
+    "nivelId": "n3",
+    "texto": "pronunciation",
+    "pista": "pronunciación",
+    "oculta": false
+  },
+  {
+    "id": "p42",
+    "nivelId": "n3",
+    "texto": "privilege",
+    "pista": "privilegio",
+    "oculta": false
+  },
+  {
+    "id": "p43",
+    "nivelId": "n3",
+    "texto": "questionnaire",
+    "pista": "cuestionario",
+    "oculta": false
+  },
+  {
+    "id": "p44",
+    "nivelId": "n3",
+    "texto": "restaurant",
+    "pista": "restaurante",
+    "oculta": false
+  },
+  {
+    "id": "p45",
+    "nivelId": "n3",
+    "texto": "silhouette",
+    "pista": "silueta",
+    "oculta": true
+  }
+]
